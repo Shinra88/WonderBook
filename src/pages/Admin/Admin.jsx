@@ -4,7 +4,7 @@ import Avatar from '../../images/avatar.png';
 import styles from './Admin.module.css';
 import { useAuth } from '../../hooks/useAuth';
 import { getAllUsers, updateUserStatus } from '../../services/adminServices';
-import UserEditModal from '../../modals/UserEditModal/UserEditModal';
+import UserEditModal from '../../Modals/UserEditModal/UserEditModal';
 import ToastSuccess from '../../components/ToastSuccess/ToastSuccess';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';

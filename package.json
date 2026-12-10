@@ -39,5 +39,10 @@
       "last 1 safari version"
     ]
   },
-  "proxy": "http://localhost:5000/"
+  "proxy": "http://localhost:5000/",
+  "overrides": {
+    "@xmldom/xmldom": "^0.9.12",
+    "rimraf": "^6.1.4",
+    "glob": "^14.0.8"
+  }
 }

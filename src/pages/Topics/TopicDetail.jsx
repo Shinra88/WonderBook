@@ -12,7 +12,7 @@ import {
 import { getPostsByTopicId, deletePost } from '../../services/postsService';
 import BackArrow from '../../components/BackArrow/BackArrow';
 import avatarDefault from '../../images/avatar.png';
-import PostModal from '../../modals/PostModal/PostModal';
+import PostModal from '../../Modals/PostModal/PostModal';
 import Pagination from '../../components/Pagination/Pagination';
 import { useAuth } from '../../hooks/useAuth';
 import ToastSuccess from '../../components/ToastSuccess/ToastSuccess';

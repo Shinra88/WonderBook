@@ -15,8 +15,8 @@ import logoCultura from '../../images/logos/cultura.png';
 import logoCdiscount from '../../images/logos/cdiscount.svg';
 import logoeBay from '../../images/logos/ebay.svg';
 import FeatherIcon from '../../images/feather.png';
-import CommentModerationModal from '../../modals/CommentModerationModal/CommentModerationModal';
-import BookFormModal from '../../modals/BookFormModal/BookFormModal';
+import CommentModerationModal from '../../Modals/CommentModerationModal/CommentModerationModal';
+import BookFormModal from '../../Modals/BookFormModal/BookFormModal';
 
 import styles from './Book.module.css';
 

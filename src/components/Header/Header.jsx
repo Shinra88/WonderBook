@@ -7,14 +7,14 @@ import Logo from '../../images/Logo.png';
 import FeatherIcon from '../../images/feather.png';
 import DropdownMenu from '../DropdownMenu/DropdownMenu';
 import DropdownYear from '../DropdownYear/DropdownYear';
-import LoginModal from '../../modals/Login/Login_modal';
-import RegisterModal from '../../modals/SignIn/SignIn';
-import ForgetModal from '../../modals/Forget/Forget';
+import LoginModal from '../../Modals/Login/Login_modal';
+import RegisterModal from '../../Modals/SignIn/SignIn';
+import ForgetModal from '../../Modals/Forget/Forget';
 import { useAuth } from '../../hooks/useAuth';
 import Avatar from '../../images/avatar.png';
 import { useFilters } from '../../hooks/filterContext';
 import { normalize } from '../../utils/helpers';
-import BookFormModal from '../../modals/BookFormModal/BookFormModal';
+import BookFormModal from '../../Modals/BookFormModal/BookFormModal';
 
 
 function Header() {

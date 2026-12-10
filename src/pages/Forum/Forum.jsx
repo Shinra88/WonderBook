@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
 import Banner from '../../images/library.png';
 import { getTopics } from '../../services/topicsService';
-import TopicModal from '../../modals/TopicModal/TopicModal';
+import TopicModal from '../../Modals/TopicModal/TopicModal';
 import { useAuth } from '../../hooks/useAuth';
 import Pagination from '../../components/Pagination/Pagination';
 import styles from './Forum.module.css';
