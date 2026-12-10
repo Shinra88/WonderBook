@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { getUserCollection, updateBookReadStatus } from '../../services/collectionService';
 import { useFilters } from '../../hooks/filterContext';
 import BookDisplay from '../../components/Books/BookDisplay/BookDisplay';
-import CommentModal from '../../modals/CommentModal/CommentModal';
+import CommentModal from '../../Modals/CommentModal/CommentModal';
 import { addOrUpdateComment } from '../../services/commentService';
 import ToastSuccess from '../../components/ToastSuccess/ToastSuccess';
 import Banner from '../../images/library.png';

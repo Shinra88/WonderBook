@@ -3,7 +3,7 @@ import Banner from '../../images/library.png';
 import Avatar from '../../images/avatar.png';
 import FeatherIcon from '../../images/feather.png';
 import styles from './Account.module.css';
-import ChangePass from '../../modals/ChangePass/ChangePass';
+import ChangePass from '../../Modals/ChangePass/ChangePass';
 import { useAuth } from '../../hooks/useAuth';
 import { updateUserProfile } from '../../services/authService';
 import { updateAvatarOnS3 } from '../../services/uploadServices';
